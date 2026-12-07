@@ -75,7 +75,12 @@ sql/        schema.sql · carga.sql · pos_carga.sql · consultas.sql
 dados/      brutos/ (zips originais) · tratados/ (CSVs prontos; geometria em EWKB hex/EWKT, SRID 4674)
 scripts/    preparar_dados.py (brutos → tratados) · gerar_dicionario.py · importar.sh · relatorio_tratamento.txt
 docs/       der.png · der.dot
+mapa_tematico/  exercício de mapa temático (gerar_mapa.py · Mapa_tematico_mamiferos_MG.pdf)
 ```
+
+## Mapa temático
+
+A entrega do exercício de mapa temático (riqueza de espécies de mamíferos por hexágono) está em [`mapa_tematico/`](mapa_tematico/README.md).
 
 ## Reprodutibilidade
 

@@ -1,0 +1,38 @@
+inicial: 13312
+sem_especie: 1775
+exoticas: 254
+fora_mg: 274
+registros_final: 11009
+especies: 236
+ano_min: 1901
+ano_max: 2026
+n_hex: 1206
+n_vazio: 920
+pct_vazio: 76.28524046434494
+mediana: 4.0
+max: 70
+pct_hex_uc_top: 70.58823529411765
+pct_hex_uc_todos: 15.091210613598674
+pct_sisbio: 88.88182396221274
+pct_2010: 83.11499272197962
+max_ponto: 952
+
+classes:
+  Sem registro: 920
+  1–2: 109
+  3–5: 58
+  6–10: 38
+  11–20: 47
+  21 ou mais: 34
+
+hexágonos mais ricos:
+   70 espécies    516 registros  (-42.84, -20.72)
+   51 espécies    263 registros  (-43.96, -19.56)
+   49 espécies    197 registros  (-43.93, -20.01)
+   46 espécies    291 registros  (-43.56, -19.32)
+   45 espécies    272 registros  (-44.13, -20.13)
+   45 espécies   1027 registros  (-43.43, -18.09)
+   42 espécies    309 registros  (-43.92, -16.77)
+   41 espécies    149 registros  (-43.39, -21.76)
+   39 espécies    105 registros  (-43.81, -21.79)
+   37 espécies     83 registros  (-44.39, -15.46)
